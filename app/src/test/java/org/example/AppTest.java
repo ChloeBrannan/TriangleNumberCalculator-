@@ -3,12 +3,16 @@
  */
 package org.example;
 
-import org.junit.jupiter.api.Test;
-import static org.junit.jupiter.api.Assertions.*;
+public class AppTest {
+    public static void main(String[] args) {
+        TriangleNumberCalculator calculator = new TriangleNumberCalculator();
 
-class AppTest {
-    @Test void appHasAGreeting() {
-        App classUnderTest = new App();
-        assertNotNull(classUnderTest.getGreeting(), "app should have a greeting");
+        boolean test1 = calculator.value(3) == 6;
+        boolean test2 = calculator.add(3, 4) == 16;
+        boolean test3 = calculator.subtract(5, 2) == 12;
+
+        System.out.println("Value test passed: " + test1);
+        System.out.println("Add test passed: " + test2);
+        System.out.println("Subtract test passed: " + test3);
     }
 }
